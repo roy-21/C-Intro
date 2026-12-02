@@ -1,0 +1,9 @@
+#include<stdio.h>
+#include<stdbool.h>
+
+int main()
+{
+    bool b = true;
+    printf("Boolean value: %d\n", b);
+    return 0;
+}
