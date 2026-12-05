@@ -12,11 +12,11 @@ int main()
 
     if (n == 0)
     {
-        printf("The number is zero\n");
+        printf("Zero\n");
     }
     else
     {
-        printf("The number is non-zero\n");
+        printf("Non-Zero\n");
     }
 
     return 0;

@@ -10,6 +10,18 @@ int main()
         printf("amra kacchi khbao\n");
     
     }
+    else if(tk >= 50)
+    {
+        printf("amra fuchka khabo\n");
+    }
+    else if(tk >= 40)
+    {
+        printf("amra singara khabo\n");
+    }
+    else if(tk >= 30)
+    {
+        printf("amra nimki khabo\n");
+    }
 
     else
     {
@@ -18,5 +30,5 @@ int main()
     }
 
     return 0;
-    
+
 }
