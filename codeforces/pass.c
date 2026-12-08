@@ -10,12 +10,13 @@ int main()
             printf("Correct\n");
         }
 
+        else
+        {
+            printf("Wrong\n");
+        }
 
 
     }
-
-
-
 
     return 0;
 }
