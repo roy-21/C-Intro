@@ -8,6 +8,7 @@ int main()
         if(pass == 1999)
         {
             printf("Correct\n");
+            break;
         }
 
         else
