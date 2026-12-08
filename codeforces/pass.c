@@ -6,8 +6,9 @@ int main()
     while(scanf("%d/n", &pass))
     {
         if(pass == 1999)
+        {
 
-
+        }
 
 
 
